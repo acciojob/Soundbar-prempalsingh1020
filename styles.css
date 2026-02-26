@@ -1,1 +1,42 @@
 /*  your css code here. If applicable */
+*{
+	padding:0px;
+	margin:0px;
+	box-sizing:border-box;
+}
+#buttons{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	gap:25px;
+	height:400px;
+	background:linear-gradient(to right, #8e44ad, #9b59b6);
+	
+	
+}
+
+.btn,.stop{
+	height:50px;
+	width:80px;
+	background-color:#6c3483;
+	border-radius:10px;
+	padding:10px;
+	color:white;
+}
+h1{
+	text-align:center;
+	text-shadow: 12px -8px 2px yellow;
+	background-color:#6c3483;
+	
+	
+}
+
+.btn:hover,.stop:hover{
+	background-color:#512e5f;
+}
+
+
+
+
+
+
